@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T04:09:41+00:00",
+  "generated_at": "2026-11-30T16:08:42+00:00",
   "series": [
     {
       "ts": "2026-07-10T08:03:57+00:00",
@@ -18554,6 +18554,20 @@
       "bikes_mechanical": 2732,
       "bikes_ebike": 2697,
       "bikes_out_of_service": 1002
+    },
+    {
+      "ts": "2026-11-30T16:08:42+00:00",
+      "date": "30/11",
+      "hour": 17,
+      "pct_bikes": 29.83,
+      "pct_mechanical": 18.04,
+      "pct_ebike": 12.25,
+      "pct_oos_anchors": 7.39,
+      "pct_oos_fleet": 19.86,
+      "bikes_total": 4383,
+      "bikes_mechanical": 2651,
+      "bikes_ebike": 1800,
+      "bikes_out_of_service": 1086
     }
   ],
   "hourly": [
@@ -30274,9 +30288,9 @@
     },
     {
       "hour": 17,
-      "avg_pct_bikes": 26.32,
-      "avg_pct_mechanical": 18.07,
-      "avg_pct_ebike": 8.59,
+      "avg_pct_bikes": 26.37,
+      "avg_pct_mechanical": 18.06,
+      "avg_pct_ebike": 8.64,
       "samples": [
         {
           "ts": "2026-07-10T15:04:49+00:00",
@@ -31161,11 +31175,25 @@
           "bikes_mechanical": 2726,
           "bikes_ebike": 1861,
           "bikes_out_of_service": 1169
+        },
+        {
+          "ts": "2026-11-30T16:08:42+00:00",
+          "date": "30/11",
+          "hour": 17,
+          "pct_bikes": 29.83,
+          "pct_mechanical": 18.04,
+          "pct_ebike": 12.25,
+          "pct_oos_anchors": 7.39,
+          "pct_oos_fleet": 19.86,
+          "bikes_total": 4383,
+          "bikes_mechanical": 2651,
+          "bikes_ebike": 1800,
+          "bikes_out_of_service": 1086
         }
       ],
-      "avg_bikes_total": 3879,
+      "avg_bikes_total": 3888,
       "avg_bikes_mechanical": 2641,
-      "avg_bikes_ebike": 1286
+      "avg_bikes_ebike": 1294
     },
     {
       "hour": 18,
