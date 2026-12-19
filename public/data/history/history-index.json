@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T17:52:44+00:00",
+  "generated_at": "2026-12-19T21:11:49+00:00",
   "timezone": "Europe/Madrid",
   "hoursByDayType": {
     "weekday": [
@@ -19,7 +19,6 @@
       15,
       16,
       17,
-      19,
       21,
       23
     ],
@@ -66,12 +65,6 @@
     ]
   },
   "files": [
-    {
-      "key": "2026-11-19-18",
-      "localDate": "2026-11-19",
-      "localHour": 19,
-      "dayType": "weekday"
-    },
     {
       "key": "2026-11-20-01",
       "localDate": "2026-11-20",
@@ -532,6 +525,12 @@
       "key": "2026-12-19-17",
       "localDate": "2026-12-19",
       "localHour": 18,
+      "dayType": "saturday"
+    },
+    {
+      "key": "2026-12-19-21",
+      "localDate": "2026-12-19",
+      "localHour": 22,
       "dayType": "saturday"
     }
   ]
