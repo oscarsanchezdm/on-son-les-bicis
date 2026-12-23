@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:32:30+00:00",
+  "generated_at": "2026-12-23T21:32:38+00:00",
   "timezone": "Europe/Madrid",
   "hoursByDayType": {
     "weekday": [
@@ -537,6 +537,12 @@
       "key": "2026-12-23-16",
       "localDate": "2026-12-23",
       "localHour": 17,
+      "dayType": "weekday"
+    },
+    {
+      "key": "2026-12-23-21",
+      "localDate": "2026-12-23",
+      "localHour": 22,
       "dayType": "weekday"
     }
   ]
